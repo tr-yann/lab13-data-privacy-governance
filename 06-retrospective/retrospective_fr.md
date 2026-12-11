@@ -1,0 +1,15 @@
+[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+
+# Retour d'Expérience : Lab 13
+
+## Ce qui a bien fonctionné
+- **Classification des Données :** La création des quatre niveaux (de Public à Restreint) a facilité l'explication à l'équipe IT des champs qui nécessitaient un chiffrement et une DLP.
+- **TIA Étape par Étape :** La TIA est complexe, mais la décomposer en un processus en 5 étapes (Cartographie, Juridique, Risque, Mesures Supplémentaires, Conclusion) fournit une méthodologie claire et défendable pour la CNIL.
+
+## Ce que je ferais différemment
+- **Privacy by Design (PbD) :** J'ajouterais une section sur la façon d'anonymiser ou de pseudonymiser les données des patients avant qu'elles ne soient envoyées à Salesforce. Si les données sont véritablement anonymisées, elles ne sont plus des données personnelles et le RGPD ne s'applique pas. C'est l'atténuation ultime.
+- **Évaluation du Fournisseur :** J'inclurais une section sur l'évaluation des propres certifications de sécurité de Salesforce (ISO 27701, SOC 2 Type II).
+
+## Risques Résiduels
+- Le paysage juridique américain est en constante évolution. Un nouveau décret exécutif ou une nouvelle décision de justice pourrait à nouveau invalider les CCT. Une veille juridique continue est nécessaire.
+- Le chiffrement BYOK ne protège que les données au repos. Si les données sont déchiffrées dans l'application Salesforce pour être affichées à un utilisateur, elles pourraient être exposées en mémoire.
