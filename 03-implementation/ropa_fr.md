@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](ropa_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](ropa_en.md) | 🇫🇷 Version Française
 
 # Registre des Activités de Traitement (RoPA) - Article 30 du RGPD
 

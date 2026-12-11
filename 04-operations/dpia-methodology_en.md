@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](dpia-methodology_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](dpia-methodology_fr.md) | 🇬🇧 English Version
 
 # Data Protection Impact Assessment (DPIA) Methodology
 
@@ -26,10 +26,10 @@ Identify risks to the data subjects. For each risk, assess the Likelihood (1-4) 
 - **Risk 3: Insider Threat (Employee selling data).** (Likelihood: 2, Severity: 3 = Risk 6 - Medium)
 
 ### Step 4: Risk Mitigation Measures
-For every High risk, we must implement a mitigation.
-- **Mitigation for Risk 1:** Implement "Bring Your Own Key" (BYOK) encryption. Salesforce stores the data, but HealthPlus holds the encryption keys. If the US government requests data from Salesforce, they get encrypted text.
+For every High risk, we must put in place a mitigation.
+- **Mitigation for Risk 1:** put in place "Bring Your Own Key" (BYOK) encryption. Salesforce stores the data, but HealthPlus holds the encryption keys. If the US government requests data from Salesforce, they get encrypted text.
 - **Mitigation for Risk 2:** Enforce MFA and strict RBAC.
-- **Mitigation for Risk 3:** Implement DLP and user behavior analytics (UBA).
+- **Mitigation for Risk 3:** put in place DLP and user behavior analytics (UBA).
 
 ## 3. DPO Sign-off
 If the residual risk (after mitigation) is still high, the DPO must consult the supervisory authority (CNIL) before proceeding. In this scenario, the BYOK encryption reduces the risk to an acceptable level.

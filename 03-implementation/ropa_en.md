@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](ropa_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](ropa_fr.md) | 🇬🇧 English Version
 
 # Record of Processing Activities (RoPA) - GDPR Article 30
 

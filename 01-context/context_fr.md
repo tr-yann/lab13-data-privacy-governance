@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
 
 # Contexte : Migration Cloud dans le Secteur de la Santé
 

@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](cross-border-transfer_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](cross-border-transfer_fr.md) | 🇬🇧 English Version
 
 # Cross-Border Data Transfer Playbook
 
@@ -21,10 +21,10 @@ To transfer data to Salesforce (US), HealthPlus must sign the 2021 Standard Cont
 ### Step 3: Assess the Risk
 - Because Salesforce is a US company, it is subject to FISA 702. The US government could theoretically compel Salesforce to hand over the unencrypted patient data. This poses a high risk to the fundamental rights of EU patients.
 
-### Step 4: Implement Supplementary Measures
-To mitigate the risk, we must implement technical measures that make the data unintelligible to US authorities.
+### Step 4: put in place Supplementary Measures
+To mitigate the risk, we must put in place technical measures that make the data unintelligible to US authorities.
 - **Supplementary Measure 1 (Technical):** BYOK (Bring Your Own Key). HealthPlus holds the encryption keys on-premise in France. Salesforce only sees encrypted blobs.
-- **Supplementary Measure 2 (Organizational):** Implement a "Challenge Policy". If Salesforce receives a government request for data, they must challenge it in court and notify HealthPlus immediately.
+- **Supplementary Measure 2 (Organizational):** put in place a "Challenge Policy". If Salesforce receives a government request for data, they must challenge it in court and notify HealthPlus immediately.
 
 ### Step 5: DPO Conclusion
-Because we have implemented BYOK encryption, even if the US government compels Salesforce to hand over the data, they will only receive encrypted text. The transfer can proceed.
+Because we have put in placeed BYOK encryption, even if the US government compels Salesforce to hand over the data, they will only receive encrypted text. The transfer can proceed.

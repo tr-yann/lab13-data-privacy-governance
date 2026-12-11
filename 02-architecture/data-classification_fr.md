@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](data-classification_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](data-classification_en.md) | 🇫🇷 Version Française
 
 # Architecture de Classification des Données
 

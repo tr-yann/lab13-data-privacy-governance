@@ -1,4 +1,4 @@
-# Lab 13: Data Privacy Governance and Protection
+﻿# Lab 13: Data Privacy Governance and Protection
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -14,7 +14,7 @@ A European healthcare provider is moving patient records to a cloud-based CRM (S
 ## Repository Structure
 - `01-context/`: The healthcare cloud migration scenario.
 - `02-architecture/`: Data classification and control matrix.
-- `03-implementation/`: The RoPA template.
+- `03-put in placeation/`: The RoPA template.
 - `04-operations/`: The DPIA methodology.
 - `05-governance/`: Cross-border transfer playbook (SCCs and TIA).
 
@@ -39,7 +39,7 @@ Un fournisseur de soins de santé européen migre les dossiers de ses patients v
 ## Structure du Répertoire
 - `01-context/` : Le scénario de migration cloud dans le secteur de la santé.
 - `02-architecture/` : Classification des données et matrice de contrôle.
-- `03-implementation/` : Le modèle de RoPA.
+- `03-put in placeation/` : Le modèle de RoPA.
 - `04-operations/` : La méthodologie d'AIPD.
 - `05-governance/` : Playbook de transfert transfrontalier (CCT et TIA).
 

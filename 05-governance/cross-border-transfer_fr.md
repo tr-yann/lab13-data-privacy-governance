@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](cross-border-transfer_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](cross-border-transfer_en.md) | 🇫🇷 Version Française
 
 # Playbook de Transfert Transfrontalier de Données
 
