@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 13
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - The US legal landscape is constantly changing. A new executive order or court ruling could invalidate the SCCs again. Continuous legal monitoring is required.
 - BYOK encryption only protects data at rest. If the data is decrypted in the Salesforce application to be displayed to a user, it might be exposed in memory.
+

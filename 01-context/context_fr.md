@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Migration Cloud dans le Secteur de la Santé
 
@@ -23,3 +23,4 @@ Les dossiers des patients contiennent des Informations de Santé Protégées (PH
 2. **Documentation :** Un RoPA complété pour l'activité de traitement du CRM.
 3. **Atténuation des Risques :** Une AIPD qui identifie les risques liés à l'utilisation d'un fournisseur cloud américain et propose des atténuations (ex: chiffrement au repos avec des clés gérées par le client).
 4. **Conformité Juridique :** Une Analyse d'Impact des Transferts (TIA) valide et des Clauses Contractuelles Types (CCT) signées avec Salesforce.
+

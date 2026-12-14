@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](ropa_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](ropa_fr.md) | English Version
 
 # Record of Processing Activities (RoPA) - GDPR Article 30
 
@@ -23,3 +23,4 @@
 ## 2. Data Minimization Check
 The CRM currently requires the patient's full address for billing. Marketing wants to add a field for "Hobbies and Interests" to personalize campaigns. 
 - **DPO Decision:** Rejected. Hobbies are not necessary for medical care and violate the data minimization principle (Art. 5(1)(c)).
+

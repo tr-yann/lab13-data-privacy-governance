@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](cross-border-transfer_en.md) | 🇫🇷 Version Française
+﻿[Read in English](cross-border-transfer_en.md) | Version Française
 
 # Playbook de Transfert Transfrontalier de Données
 
@@ -28,3 +28,4 @@ Pour atténuer le risque, nous devons mettre en œuvre des mesures techniques qu
 
 ### Étape 5 : Conclusion du DPO
 Parce que nous avons mis en œuvre le chiffrement BYOK, même si le gouvernement américain contraint Salesforce à remettre les données, il ne recevra que du texte chiffré. Le transfert peut avoir lieu.
+

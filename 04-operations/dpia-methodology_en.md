@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](dpia-methodology_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](dpia-methodology_fr.md) | English Version
 
 # Data Protection Impact Assessment (DPIA) Methodology
 
@@ -33,3 +33,4 @@ For every High risk, we must put in place a mitigation.
 
 ## 3. DPO Sign-off
 If the residual risk (after mitigation) is still high, the DPO must consult the supervisory authority (CNIL) before proceeding. In this scenario, the BYOK encryption reduces the risk to an acceptable level.
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: Healthcare Cloud Migration
 
@@ -23,3 +23,4 @@ Patient records contain Protected Health Information (PHI) and Personally Identi
 2. **Documentation:** A completed RoPA for the CRM processing activity.
 3. **Risk Mitigation:** A DPIA that identifies the risks of using a US cloud provider and proposes mitigations (e.g., encryption at rest with client-managed keys).
 4. **Legal Compliance:** A valid Transfer Impact Assessment (TIA) and Standard Contractual Clauses (SCCs) signed with Salesforce.
+

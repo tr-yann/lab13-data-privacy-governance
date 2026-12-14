@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](data-classification_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](data-classification_fr.md) | English Version
 
 # Data Classification Architecture
 
@@ -18,4 +18,5 @@ You cannot protect what you don't know you have. GDPR Article 5 requires data mi
 - **Salesforce Shield:** We will use Salesforce Shield to put in place Platform Encryption for all Tier 3 and Tier 4 fields.
 - **Data Loss Prevention (DLP):** We will configure DLP rules to block the export of Tier 4 data (PHI) to unapproved devices or personal email addresses.
 - **Access Control:** Only users with the "Medical Staff" role can view Tier 4 fields. The "Marketing" role can only see Tier 2 and anonymized Tier 3 data.
+
 

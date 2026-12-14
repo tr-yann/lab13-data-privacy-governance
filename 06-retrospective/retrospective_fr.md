@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 13
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - Le paysage juridique américain est en constante évolution. Un nouveau décret exécutif ou une nouvelle décision de justice pourrait à nouveau invalider les CCT. Une veille juridique continue est nécessaire.
 - Le chiffrement BYOK ne protège que les données au repos. Si les données sont déchiffrées dans l'application Salesforce pour être affichées à un utilisateur, elles pourraient être exposées en mémoire.
+

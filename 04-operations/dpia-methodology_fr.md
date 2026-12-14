@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](dpia-methodology_en.md) | 🇫🇷 Version Française
+﻿[Read in English](dpia-methodology_en.md) | Version Française
 
 # Méthodologie d'Analyse d'Impact relative à la Protection des Données (AIPD)
 
@@ -33,3 +33,4 @@ Pour chaque risque élevé, nous devons mettre en œuvre une atténuation.
 
 ## 3. Validation du DPO
 Si le risque résiduel (après atténuation) est encore élevé, le DPO doit consulter l'autorité de contrôle (CNIL) avant de poursuivre. Dans ce scénario, le chiffrement BYOK réduit le risque à un niveau acceptable.
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](cross-border-transfer_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](cross-border-transfer_fr.md) | English Version
 
 # Cross-Border Data Transfer Playbook
 
@@ -28,3 +28,4 @@ To mitigate the risk, we must put in place technical measures that make the data
 
 ### Step 5: DPO Conclusion
 Because we have put in placeed BYOK encryption, even if the US government compels Salesforce to hand over the data, they will only receive encrypted text. The transfer can proceed.
+

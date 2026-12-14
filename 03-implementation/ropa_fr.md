@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](ropa_en.md) | 🇫🇷 Version Française
+﻿[Read in English](ropa_en.md) | Version Française
 
 # Registre des Activités de Traitement (RoPA) - Article 30 du RGPD
 
@@ -23,3 +23,4 @@
 ## 2. Vérification de la Minimisation des Données
 Le CRM exige actuellement l'adresse complète du patient pour la facturation. Le service Marketing souhaite ajouter un champ pour les "Loisirs et Centres d'intérêt" afin de personnaliser les campagnes.
 - **Décision du DPO :** Rejeté. Les loisirs ne sont pas nécessaires aux soins médicaux et violent le principe de minimisation des données (Art. 5(1)(c)).
+

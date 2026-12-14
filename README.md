@@ -1,6 +1,6 @@
 ﻿# Lab 13: Data Privacy Governance and Protection
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A European healthcare provider is moving patient records to a cloud-based CRM (Salesforce) hosted in the United States. The Data Protection Officer (DPO) and the CISO need to ensure that the data is classified, the processing is documented, the risks are assessed, and the cross-border transfer is legally compliant with GDPR and the Schrems II ruling.
@@ -21,7 +21,7 @@ A European healthcare provider is moving patient records to a cloud-based CRM (S
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -44,6 +44,7 @@ Un fournisseur de soins de santé européen migre les dossiers de ses patients v
 - `05-governance/` : Playbook de transfert transfrontalier (CCT et TIA).
 
 </details>
+
 
 
 

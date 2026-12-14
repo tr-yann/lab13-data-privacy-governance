@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](data-classification_en.md) | 🇫🇷 Version Française
+﻿[Read in English](data-classification_en.md) | Version Française
 
 # Architecture de Classification des Données
 
@@ -18,3 +18,4 @@ Vous ne pouvez pas protéger ce que vous ne savez pas que vous possédez. L'Arti
 - **Salesforce Shield :** Nous utiliserons Salesforce Shield pour implémenter le chiffrement de plateforme pour tous les champs de Tier 3 et Tier 4.
 - **Data Loss Prevention (DLP) :** Nous configurerons des règles DLP pour bloquer l'exportation de données de Tier 4 (PHI) vers des appareils non approuvés ou des adresses email personnelles.
 - **Contrôle d'Accès :** Seuls les utilisateurs ayant le rôle "Personnel Médical" peuvent voir les champs de Tier 4. Le rôle "Marketing" ne peut voir que les données de Tier 2 et les données Tier 3 anonymisées.
+
