@@ -11,6 +11,11 @@ A European healthcare provider is moving patient records to a cloud-based CRM (S
 - **Data Protection Impact Assessment (DPIA):** A methodology to assess high-risk processing.
 - **Cross-Border Transfers:** Applying Standard Contractual Clauses (SCCs) and Transfer Impact Assessments (TIAs) for US transfers.
 
+## Processor breach notification and controller assessment
+
+- [Processor breach escalation (EN)](04-operations/processor-breach-escalation_en.md)
+- [Notification des violations par les sous-traitants (FR)](04-operations/notification-sous-traitant-violation_fr.md)
+
 ## Repository Structure
 - `01-context/`: The healthcare cloud migration scenario.
 - `02-architecture/`: Data classification and control matrix.
