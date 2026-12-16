@@ -17,7 +17,7 @@
 | **Base Légale pour Données Spéciales (Art. 9)** | Prise en charge sanitaire ou sociale (Art. 9(2)(h)). |
 | **Destinataires** | Personnel médical, service de facturation, Salesforce (en tant que sous-traitant). |
 | **Transfert Transfrontalier** | Oui. Les données sont hébergées aux États-Unis (Salesforce). Les CCT et la TIA sont en place. |
-| **Durée de Conservation** | Patients actifs : Durée des soins + 20 ans (exigence légale de conservation médicale en France). Patients inactifs : 5 ans après le dernier contact. |
+| **Durée de Conservation** | Appliquer une durée documentée par catégorie de dossier et juridiction. Les dossiers des établissements de santé français sont généralement conservés pendant 20 ans à compter du dernier séjour/de la dernière consultation pertinente, sous réserve des exceptions légales ; les durées applicables en Belgique doivent être validées séparément. Les pièces de facturation suivent leurs propres obligations de conservation. Ne pas utiliser le CRM comme dossier clinique de référence sans validation formelle de son rôle et de ses contrôles de conservation. |
 | **Mesures de Sécurité** | Chiffrement de la plateforme (Salesforce Shield), RBAC, MFA, journalisation, DLP. |
 
 ## 2. Vérification de la Minimisation des Données

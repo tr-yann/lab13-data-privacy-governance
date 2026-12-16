@@ -17,7 +17,7 @@
 | **Legal Basis for Special Data (Art. 9)** | Provision of health or social care (Art. 9(2)(h)). |
 | **Recipients** | Medical staff, billing department, Salesforce (as processor). |
 | **Cross-Border Transfer** | Yes. Data is hosted in the US (Salesforce). SCCs and TIA are in place. |
-| **Retention Period** | Active patients: Duration of care + 20 years (legal medical retention requirement in France). Inactive patients: 5 years after last contact. |
+| **Retention Period** | Apply a documented schedule by record category and jurisdiction. French healthcare-establishment records are generally retained for 20 years from the last relevant stay/consultation, subject to statutory exceptions; Belgian records require a separately validated national schedule. Billing records follow their own statutory retention rules. Do not treat the CRM as the authoritative clinical record unless its role and retention controls are formally approved. |
 | **Security Measures** | Platform encryption (Salesforce Shield), RBAC, MFA, logging, DLP. |
 
 ## 2. Data Minimization Check
