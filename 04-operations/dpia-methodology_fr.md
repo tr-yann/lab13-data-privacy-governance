@@ -6,7 +6,7 @@
 En vertu de l'Article 35 du RGPD, une AIPD est obligatoire lorsqu'une activité de traitement est susceptible d'engendrer un risque élevé pour les droits et libertés des personnes physiques. Cela inclut :
 - Le traitement à grande échelle de catégories spéciales de données (ex: données de santé).
 - La surveillance systématique d'une zone accessible au public.
-- L'utilisation de nouvelles technologies (ex: IA, biométrie).
+- L'utilisation de nouvelles technologies (ex: biométrie).
 
 ## 2. La Méthodologie en Quatre Étapes
 
