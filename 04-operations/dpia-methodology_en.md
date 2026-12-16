@@ -6,7 +6,7 @@
 Under GDPR Article 35, a DPIA is mandatory when a processing activity is likely to result in a high risk to the rights and freedoms of natural persons. This includes:
 - Large-scale processing of special categories of data (e.g., health data).
 - Systematic monitoring of a publicly accessible area.
-- Using new technologies (e.g., AI, biometrics).
+- Using new technologies (e.g., biometrics).
 
 ## 2. The Four-Step Methodology
 
