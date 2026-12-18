@@ -14,3 +14,6 @@
 - Le paysage juridique américain est en constante évolution. Un nouveau décret exécutif ou une nouvelle décision de justice pourrait à nouveau invalider les CCT. Une veille juridique continue est nécessaire.
 - Le chiffrement BYOK ne protège que les données au repos. Si les données sont déchiffrées dans l'application Salesforce pour être affichées à un utilisateur, elles pourraient être exposées en mémoire.
 
+## Note sur les preuves et l'interprétation
+
+Le scénario CRM santé est illustratif. La base juridique, la condition de l'article 9, la durée de conservation, les rôles de responsable du traitement, le mécanisme de transfert et l'autorité de contrôle doivent être déterminés pour le traitement réel. Ne pas assimiler la pseudonymisation à l'anonymisation ni considérer qu'une certification fournisseur suffit à établir la conformité au RGPD.
