@@ -1,5 +1,9 @@
 ﻿# Lab 13: Data Privacy Governance and Protection
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -30,6 +34,7 @@ A European healthcare provider is moving patient records to a cloud-based CRM (S
 
 <br>
 
+<a id="french-version"></a>
 # Lab 13 : Gouvernance et Protection de la Vie Privée des Données
 
 ## Le Problème Métier
