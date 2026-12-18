@@ -1,36 +1,31 @@
-﻿[Read in English](dpia-methodology_en.md) | Version Française
+[Read in English](dpia-methodology_en.md) | Version Française
 
-# Méthodologie d'Analyse d'Impact relative à la Protection des Données (AIPD)
+# Méthodologie d'analyse d'impact relative à la protection des données (AIPD)
 
-## 1. Quand une AIPD est-elle Requise ?
-En vertu de l'Article 35 du RGPD, une AIPD est obligatoire lorsqu'une activité de traitement est susceptible d'engendrer un risque élevé pour les droits et libertés des personnes physiques. Cela inclut :
-- Le traitement à grande échelle de catégories spéciales de données (ex: données de santé).
-- La surveillance systématique d'une zone accessible au public.
-- L'utilisation de nouvelles technologies (ex: biométrie).
+## 1. Quand une AIPD est-elle requise ?
+En vertu de l'article 35 du RGPD, le responsable du traitement doit réaliser une AIPD avant le traitement lorsque sa nature, sa portée, son contexte et ses finalités sont susceptibles d'engendrer un risque élevé pour les droits et libertés des personnes. Le traitement à grande échelle de données de santé relevant de catégories particulières constitue un indice fort de la nécessité d'une AIPD. L'évaluation doit porter sur le traitement réel et ne peut être remplacée par une simple liste de contrôle générique du fournisseur.
 
-## 2. La Méthodologie en Quatre Étapes
+## 2. Méthodologie en quatre étapes
 
-### Étape 1 : Description du Traitement
-- Cartographier le flux de données. D'où viennent les données ? Où sont-elles stockées ? Qui y a accès ?
-- Dans notre scénario, les données circulent du patient (en France) vers le CRM Salesforce (hébergé aux États-Unis).
+### Étape 1 : Décrire le traitement
+- Cartographier les finalités, les personnes concernées, les catégories de données, les sources, les destinataires, les systèmes, les lieux, les durées de conservation et les accès.
+- Identifier les rôles de chaque responsable du traitement, responsable conjoint, sous-traitant et sous-traitant ultérieur.
+- Dans ce scénario, les données des patients peuvent être consultées ou stockées par un fournisseur SaaS basé aux États-Unis. Distinguer le lieu d'hébergement, les accès du support, la télémétrie, les sauvegardes et les transferts ultérieurs.
 
-### Étape 2 : Évaluation de la Nécessité et de la Proportionnalité
-- Le traitement est-il nécessaire à la finalité ?
-- Existe-t-il un moyen moins intrusif d'atteindre le même résultat ?
-- *Exemple :* Le CRM a-t-il vraiment besoin de l'adresse exacte du patient, ou une localisation au niveau de la ville suffirait-elle pour le marketing ?
+### Étape 2 : Évaluer la nécessité et la proportionnalité
+- Confirmer la base juridique au titre de l'article 6 et une condition applicable de l'article 9 pour les données de santé.
+- Vérifier que chaque champ de données est nécessaire à la finalité déclarée et qu'aucune solution moins intrusive n'est disponible.
+- Séparer les soins cliniques du marketing ; ne pas supposer que la base juridique des soins autorise également l'utilisation marketing.
 
-### Étape 3 : Identification et Évaluation des Risques
-Identifier les risques pour les personnes concernées. Pour chaque risque, évaluer la Probabilité (1-4) et la Gravité (1-4).
-- **Risque 1 : Accès Non Autorisé par les Autorités Américaines.** (Probabilité : 3, Gravité : 4 = Risque 12 - Élevé)
-- **Risque 2 : Violation de Données chez Salesforce.** (Probabilité : 2, Gravité : 4 = Risque 8 - Moyen)
-- **Risque 3 : Menace Interne (Employé vendant des données).** (Probabilité : 2, Gravité : 3 = Risque 6 - Moyen)
+### Étape 3 : Identifier et évaluer les risques
+Évaluer les risques pour les personnes, et pas uniquement les pertes pour l'entreprise. Examiner la confidentialité, l'intégrité, la disponibilité, la discrimination, la perte de maîtrise, les accès non autorisés, les défaillances du fournisseur et les accès internationaux. Consigner les hypothèses, les preuves, la probabilité, la gravité et les groupes concernés. Les scores numériques facilitent la priorisation mais ne constituent pas des conclusions juridiques.
 
-### Étape 4 : Mesures d'Atténuation des Risques
-Pour chaque risque élevé, nous devons mettre en œuvre une atténuation.
-- **Atténuation du Risque 1 :** Mettre en œuvre le chiffrement "Bring Your Own Key" (BYOK). Salesforce stocke les données, mais HealthPlus détient les clés de chiffrement. Si le gouvernement américain demande des données à Salesforce, il obtient du texte chiffré.
-- **Atténuation du Risque 2 :** Imposer le MFA et un RBAC strict.
-- **Atténuation du Risque 3 :** Mettre en œuvre la DLP et l'analyse du comportement des utilisateurs (UBA).
+### Étape 4 : Définir les mesures et le risque résiduel
+Choisir les mesures selon les risques : minimisation, pseudonymisation, chiffrement, gestion des clés, contrôle d'accès, journalisation, gouvernance du fournisseur, limitation de la conservation, réponse aux incidents et procédures testées de suppression et de sortie.
 
-## 3. Validation du DPO
-Si le risque résiduel (après atténuation) est encore élevé, le DPO doit consulter l'autorité de contrôle (CNIL) avant de poursuivre. Dans ce scénario, le chiffrement BYOK réduit le risque à un niveau acceptable.
+Le chiffrement avec des clés gérées par le client peut réduire certains risques, mais ne garantit pas que le fournisseur n'accède jamais aux données en clair ni que tous les risques d'accès légal soient éliminés. Évaluer l'architecture réelle du produit et les chemins de traitement.
 
+## 3. Avis du DPO et consultation préalable
+Le DPO conseille le responsable du traitement sur l'AIPD et en surveille la réalisation. Si l'AIPD indique que le traitement présenterait un risque résiduel élevé en l'absence de mesures supplémentaires, le responsable du traitement doit consulter l'autorité de contrôle compétente avant le traitement, conformément à l'article 36 du RGPD. Le DPO ne se substitue pas au responsable du traitement dans la prise de décision.
+
+Une AIPD n'est pas achevée du seul fait qu'un contrat fournisseur est signé ou qu'un score de risque est réduit. Documenter la décision, les risques résiduels, les responsables, le résultat de la consultation lorsqu'elle est requise et les déclencheurs de réexamen.
