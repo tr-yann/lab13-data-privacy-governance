@@ -1,22 +1,21 @@
-﻿[Lire en Français](data-classification_fr.md) | English Version
+[Lire en Français](data-classification_fr.md) | English Version
 
 # Data Classification Architecture
 
-## 1. The Need for Classification
-You cannot protect what you don't know you have. GDPR Article 5 requires data minimization and purpose limitation. To achieve this, we must classify data so that the correct security controls (encryption, access control, retention) are applied automatically.
+## 1. Purpose
+Classification helps determine proportionate security, access, retention and handling controls. GDPR does not define the four internal tiers below; they are an organisational scheme for this case study. Personal data is not automatically a GDPR special category, while health data is a special category under Article 9.
 
-## 2. The Classification Tiers
+## 2. Illustrative Classification Tiers
 
-| Tier | Label | Definition | Examples in CRM | Security Controls Required |
-| :--- | :--- | :--- | :--- | :--- |
-| **Tier 1** | **Public** | Data intended for the general public. No harm if disclosed. | Marketing brochures, public clinic addresses. | None (standard web hosting). |
-| **Tier 2** | **Internal** | Data for internal use only. Minor harm if disclosed. | Internal meeting notes, staff directories. | SSO, standard access control. |
-| **Tier 3** | **Confidential (PII)** | Personal data that can identify a person. Significant harm if disclosed. | Names, addresses, phone numbers, email addresses. | Encryption at rest and in transit, RBAC, audit logs. |
-| **Tier 4** | **Restricted (PHI)** | Special category data (Health data, biometrics). Severe harm and regulatory fines if disclosed. | Medical diagnoses, prescriptions, lab results, genetic data. | Field-level encryption (Tokenization), strict RBAC, MFA, DLP (Data Loss Prevention), no cross-border transfer without SCCs. |
+| Tier | Label | Definition | Examples in CRM | Baseline controls |
+|---|---|---|---|---|
+| 1 | Public | Approved for public release. | Public clinic addresses, published service information. | Integrity, availability, change approval and protection against defacement. |
+| 2 | Internal | Non-public operational information with limited impact if disclosed. | Internal procedures, staff directory fields not otherwise restricted. | Authenticated access, least privilege, logging and retention controls. |
+| 3 | Confidential (personal data) | Personal data requiring protection against unauthorised access or disclosure. | Patient contact details, staff records, customer identifiers. | Encryption in transit and at rest where appropriate, RBAC, audit logging, purpose limitation and retention controls. |
+| 4 | Restricted (special-category or highly sensitive data) | Health data and other sensitive information requiring enhanced safeguards. | Diagnoses, prescriptions, laboratory results, genetic data; biometric data only where processed for the purpose of uniquely identifying a person. | Strict role-based access, MFA, strong audit trails, data minimisation, encryption and key-management controls, export restrictions and documented transfer safeguards. |
 
-## 3. implementation in the CRM (Salesforce)
-- **Salesforce Shield:** We will use Salesforce Shield to put in place Platform Encryption for all Tier 3 and Tier 4 fields.
-- **Data Loss Prevention (DLP):** We will configure DLP rules to block the export of Tier 4 data (PHI) to unapproved devices or personal email addresses.
-- **Access Control:** Only users with the "Medical Staff" role can view Tier 4 fields. The "Marketing" role can only see Tier 2 and anonymized Tier 3 data.
-
-
+## 3. Implementation Considerations for a SaaS CRM
+- **Encryption:** Assess the product's actual encryption capabilities, key ownership, key rotation, backup coverage and whether the provider can access plaintext during application processing. Customer-managed keys do not, by themselves, eliminate all provider or government-access risks.
+- **Data Loss Prevention:** Apply export controls and monitoring to sensitive records, with a controlled exception process for legitimate clinical and operational workflows.
+- **Access Control:** Grant access by job function and care relationship, not merely by broad department labels. Review emergency access and record each use.
+- **Transfers:** Use a valid GDPR Chapter V transfer mechanism for each relevant transfer. SCCs are one possible safeguard, not the only possible mechanism.
