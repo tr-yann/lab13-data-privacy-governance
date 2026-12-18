@@ -1,26 +1,27 @@
-﻿[Lire en Français](context_fr.md) | English Version
+[Lire en Français](context_fr.md) | English Version
 
 # Context: Healthcare Cloud Migration
 
-## The Scenario
-"HealthPlus" is a hospital group operating in France and Belgium. They have decided to replace their on-premise patient management system with a US-based SaaS CRM (Salesforce) to improve patient engagement. 
+## Scenario
+"HealthPlus" is a fictional hospital group operating in France and Belgium. It is assessing whether to replace parts of its on-premises patient-management environment with a US-based SaaS CRM to support patient engagement. The scenario is an assessment exercise, not an approved procurement decision.
 
-## The Privacy Challenge
-Patient records contain Protected Health Information (PHI) and Personally Identifiable Information (PII). This is the most sensitive data category under GDPR. 
+## Privacy and Data-Protection Challenge
+Patient records include special-category health data under GDPR Article 9. "PHI" is terminology commonly used under US health-privacy law; it is not a separate GDPR data category.
 
-1. **Data Loss Risk:** If Salesforce is breached, sensitive medical data could be exposed.
-2. **Legal Risk:** Transferring data to the US is complex following the Schrems II ruling, which invalidated the previous Privacy Shield.
-3. **Regulatory Scrutiny:** The French CNIL and the Belgian DPA are highly active in enforcing GDPR.
+1. **Confidentiality and security:** A supplier incident or misconfiguration could expose sensitive patient data.
+2. **International transfers:** Access to or storage of EU personal data in the United States requires a valid Chapter V GDPR transfer mechanism. Assess whether the importer is covered by a currently valid adequacy decision such as the EU-US Data Privacy Framework; otherwise consider appropriate safeguards such as Standard Contractual Clauses, together with a transfer impact assessment where required.
+3. **Regulatory oversight:** The French CNIL and Belgian Data Protection Authority may be relevant depending on the controller's establishment, processing and lead supervisory authority arrangements.
 
 ## Regulatory and Compliance Constraints
-- **GDPR Article 5:** Principles of processing (lawfulness, fairness, transparency, purpose limitation, data minimization).
-- **GDPR Article 30:** Requirement to maintain a Record of Processing Activities (RoPA).
-- **GDPR Article 35:** Requirement to conduct a DPIA for high-risk processing (e.g., large-scale processing of health data).
-- **GDPR Article 44-49:** Rules for transferring personal data to third countries.
+- **GDPR Article 5:** Principles of processing, including lawfulness, fairness, transparency, purpose limitation and data minimisation.
+- **GDPR Article 9:** Conditions for processing special categories of personal data, including health data.
+- **GDPR Article 30:** Records of processing activities.
+- **GDPR Article 35:** DPIA where processing is likely to result in high risk.
+- **GDPR Chapter V (Articles 44–49):** Transfers of personal data to third countries.
 
 ## Success Criteria
-1. **Data Visibility:** A clear classification scheme that identifies exactly which fields in the CRM contain PII/PHI.
-2. **Documentation:** A completed RoPA for the CRM processing activity.
-3. **Risk Mitigation:** A DPIA that identifies the risks of using a US cloud provider and proposes mitigations (e.g., encryption at rest with client-managed keys).
-4. **Legal Compliance:** A valid Transfer Impact Assessment (TIA) and Standard Contractual Clauses (SCCs) signed with Salesforce.
-
+1. **Data Visibility:** Map CRM fields, data subjects, purposes, data sources, recipients and retention periods.
+2. **Documentation:** Complete the relevant record of processing activities and processor assessment.
+3. **Risk Mitigation:** Conduct a DPIA that assesses the actual processing, supplier access, sub-processors, security measures and transfer risks.
+4. **Transfer Compliance:** Identify and document the valid transfer mechanism for each relevant data flow; do not assume that SCCs are always required or that signing them alone makes a transfer compliant.
+5. **Technical Assurance:** Evaluate encryption, key control, access to plaintext during processing, logging, deletion, backup and incident-response capabilities.
