@@ -1,31 +1,34 @@
-﻿[Read in English](cross-border-transfer_en.md) | Version Française
+[Read in English](cross-border-transfer_en.md) | Version Française
 
-# Playbook de Transfert Transfrontalier de Données
+# Playbook de transfert transfrontalier de données
 
-## 1. Le Défi de Schrems II
-En 2020, la Cour de Justice de l'Union Européenne (CJUE) a invalidé le Bouclier de Protection des Données UE-États-Unis (Privacy Shield). Cela signifie que le transfert de données personnelles vers les États-Unis n'est plus automatiquement légal. La CJUE a statué que les lois de surveillance américaines (comme la FISA 702) n'offrent pas de garanties de vie privée suffisantes pour les citoyens de l'UE.
+## 1. Cadre juridique actuel
+L'arrêt Schrems II de la CJUE, rendu en 2020, a invalidé le Privacy Shield UE–États-Unis. La Commission européenne a ensuite adopté, le 10 juillet 2023, la décision d'adéquation relative au cadre UE–États-Unis de protection des données (DPF). Un transfert vers une organisation américaine peut s'appuyer sur l'article 45 du RGPD lorsque le destinataire est actuellement certifié au titre du DPF et que cette certification couvre les données et le traitement concernés. Vérifier le statut du destinataire au moment du transfert ; ne pas supposer que tout fournisseur américain est couvert.
 
-## 2. Le Mécanisme Juridique : Clauses Contractuelles Types (CCT)
-Pour transférer des données à Salesforce (États-Unis), HealthPlus doit signer les Clauses Contractuelles Types (CCT) de 2021 avec eux. Cependant, signer les CCT ne suffit pas. Nous devons également mener une Analyse d'Impact des Transferts (TIA).
+Lorsque le destinataire ne relève pas d'une décision d'adéquation applicable, examiner un outil de transfert prévu à l'article 46, tel que les clauses contractuelles types (CCT) de 2021, accompagné d'une analyse d'impact du transfert et de mesures supplémentaires lorsque cela est nécessaire. Un contrat de sous-traitance au titre de l'article 28 demeure nécessaire lorsque le destinataire agit en qualité de sous-traitant, quel que soit le mécanisme de transfert.
 
-## 3. L'Analyse d'Impact des Transferts (TIA)
+## 2. Cartographier le transfert réel
+- **Exportateur :** identifier le responsable du traitement ou le sous-traitant établi dans l'UE.
+- **Importateur :** identifier l'entité juridique américaine qui reçoit effectivement les données et les éventuels destinataires ultérieurs.
+- **Données :** préciser les catégories, notamment les données de santé relevant de l'article 9 du RGPD.
+- **Accès et localisation :** cartographier l'hébergement, les accès du support, la télémétrie, les sauvegardes, les sous-traitants ultérieurs et l'administration à distance.
+- **Finalité et rôle :** confirmer les rôles de responsable/sous-traitant, les finalités, les instructions et les durées de conservation.
 
-### Étape 1 : Cartographier le Transfert
-- **Exportateur :** HealthPlus (France)
-- **Importateur :** Salesforce (États-Unis)
-- **Données :** Noms des patients, adresses et diagnostics médicaux (PHI).
+## 3. Évaluer l'environnement juridique et opérationnel
+- Évaluer les lois américaines et les pouvoirs d'accès des autorités au regard de l'importateur, des services et des flux de données concernés. Ne pas supposer que toutes les entreprises américaines ou tous les jeux de données relèvent automatiquement du même régime d'accès légal.
+- Vérifier la certification DPF du destinataire et son périmètre, ou l'efficacité des garanties retenues au titre de l'article 46.
+- Consigner l'analyse d'impact du transfert, les évolutions juridiques pertinentes, l'architecture technique et les risques résiduels.
 
-### Étape 2 : Identifier le Cadre Juridique dans le Pays de Destination
-- **Loi Américaine :** La Section 702 de la FISA et le Décret Exécutif 12333 permettent aux agences de renseignement américaines d'accéder aux données détenues par des entreprises américaines (comme Salesforce) sans mandat.
+## 4. Mesures supplémentaires
+Sélectionner des mesures efficaces au regard du traitement réel :
+- **Chiffrement :** les clés gérées par le client peuvent réduire certains risques, mais ne garantissent pas qu'un fournisseur SaaS ne puisse pas accéder aux données en clair lorsqu'il fournit les fonctions applicatives. Vérifier où le déchiffrement intervient, qui peut le déclencher et si le personnel du fournisseur ou ses sous-traitants ultérieurs peuvent accéder aux données en clair.
+- **Pseudonymisation et minimisation :** conserver, lorsque cela est possible, les informations de réidentification sous le contrôle de l'exportateur ; ne transférer que les données nécessaires au service.
+- **Accès et audit :** imposer le moindre privilège, une authentification forte, la journalisation des accès, l'approbation des accès de support et des revues périodiques.
+- **Garanties contractuelles :** exiger la transparence sur les demandes gouvernementales lorsque la loi le permet, contester les demandes illégales ou excessives lorsque cela est juridiquement possible, limiter les divulgations et notifier l'exportateur lorsque cela est autorisé. Ne pas promettre que le fournisseur pourra toujours notifier ou contester avec succès une demande.
 
-### Étape 3 : Évaluer le Risque
-- Parce que Salesforce est une entreprise américaine, elle est soumise à la FISA 702. Le gouvernement américain pourrait théoriquement contraindre Salesforce à remettre les données non chiffrées des patients. Cela pose un risque élevé pour les droits fondamentaux des patients de l'UE.
+Si le fournisseur SaaS doit traiter des données de santé en clair et que des mesures supplémentaires efficaces ne permettent pas de répondre aux risques identifiés, envisager de revoir le service, de limiter les données, de choisir un autre fournisseur ou de ne pas procéder au transfert.
 
-### Étape 4 : Mettre en Œuvre des Mesures Supplémentaires
-Pour atténuer le risque, nous devons mettre en œuvre des mesures techniques qui rendent les données inintelligibles pour les autorités américaines.
-- **Mesure Supplémentaire 1 (Technique) :** BYOK (Bring Your Own Key). HealthPlus détient les clés de chiffrement sur site en France. Salesforce ne voit que des blocs chiffrés.
-- **Mesure Supplémentaire 2 (Organisationnelle) :** Mettre en œuvre une "Politique de Contestation". Si Salesforce reçoit une demande gouvernementale de données, elle doit la contester en justice et notifier immédiatement HealthPlus.
+## 5. Avis du DPO et décision du responsable du traitement
+Le DPO conseille le responsable du traitement ; ce dernier demeure responsable de la décision relative au transfert et au traitement. Le recours au DPF ou aux CCT ne démontre pas la conformité à l'ensemble du RGPD. Réaliser l'AIPD lorsqu'elle est requise, évaluer le risque résiduel et consulter l'autorité de contrôle au titre de l'article 36 avant le traitement si l'AIPD indique un risque résiduel élevé en l'absence de mesures supplémentaires.
 
-### Étape 5 : Conclusion du DPO
-Parce que nous avons mis en œuvre le chiffrement BYOK, même si le gouvernement américain contraint Salesforce à remettre les données, il ne recevra que du texte chiffré. Le transfert peut avoir lieu.
-
+Ne pas conclure qu'un transfert peut avoir lieu au seul motif que BYOK est activé ou qu'un contrat est signé. Documenter le mécanisme, la certification du destinataire ou les garanties, les éléments techniques, les risques résiduels, le décideur et la date de réexamen.
