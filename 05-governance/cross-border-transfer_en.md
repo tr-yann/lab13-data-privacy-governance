@@ -1,31 +1,34 @@
-﻿[Lire en Français](cross-border-transfer_fr.md) | English Version
+[Lire en Français](cross-border-transfer_fr.md) | English Version
 
 # Cross-Border Data Transfer Playbook
 
-## 1. The Schrems II Challenge
-In 2020, the Court of Justice of the European Union (CJEU) invalidated the EU-US Privacy Shield. This means that transferring personal data to the US is no longer automatically legal. The CJEU ruled that US surveillance laws (like FISA 702) do not provide sufficient privacy guarantees for EU citizens.
+## 1. Current Legal Framework
+The CJEU's 2020 Schrems II judgment invalidated the EU-US Privacy Shield. The European Commission subsequently adopted the EU-US Data Privacy Framework (DPF) adequacy decision on 10 July 2023. A transfer to a US organisation may rely on GDPR Article 45 where the recipient is currently certified under the DPF and the certification covers the relevant data and processing. Verify the recipient's status at the time of transfer; do not assume that every US provider is covered.
 
-## 2. The Legal Mechanism: Standard Contractual Clauses (SCCs)
-To transfer data to Salesforce (US), HealthPlus must sign the 2021 Standard Contractual Clauses (SCCs) with them. However, signing the SCCs is not enough. We must also conduct a Transfer Impact Assessment (TIA).
+Where the recipient is not covered by an applicable adequacy decision, assess an Article 46 transfer tool such as the 2021 Standard Contractual Clauses (SCCs), together with a transfer impact assessment and supplementary measures where required. A processor agreement under Article 28 remains necessary where the recipient acts as a processor, regardless of the transfer mechanism.
 
-## 3. The Transfer Impact Assessment (TIA)
+## 2. Map the Actual Transfer
+- **Exporter:** Identify the EU controller or processor and its establishment.
+- **Importer:** Identify the exact US legal entity receiving the data and any onward recipients.
+- **Data:** Specify categories, including special-category health data under GDPR Article 9.
+- **Access and location:** Map hosting, support access, telemetry, backups, subprocessors and remote administration.
+- **Purpose and role:** Confirm controller/processor roles, purposes, instructions and retention.
 
-### Step 1: Map the Transfer
-- **Exporter:** HealthPlus (France)
-- **Importer:** Salesforce (US)
-- **Data:** Patient names, addresses, and medical diagnoses (PHI).
+## 3. Assess the Legal and Practical Environment
+- Assess relevant US laws and government-access powers in relation to the specific importer, services and data flows. Do not assume that every US company or every dataset is automatically subject to the same legal access regime.
+- Assess the recipient's DPF certification and scope, or the effectiveness of the selected Article 46 safeguards.
+- Record the transfer impact assessment, relevant legal developments, technical architecture and any residual risks.
 
-### Step 2: Identify the Legal Framework in the Destination Country
-- **US Law:** FISA Section 702 and Executive Order 12333 allow US intelligence agencies to access data held by US companies (like Salesforce) without a warrant.
+## 4. Supplementary Measures
+Select measures that are effective for the actual processing:
+- **Encryption:** Customer-managed keys can reduce some risks, but do not guarantee that a SaaS provider cannot access plaintext while providing application functions. Confirm where decryption occurs, who can invoke it, and whether provider personnel or subprocessors can access plaintext.
+- **Pseudonymisation and minimisation:** Keep re-identification information under the exporter's control where feasible; transfer only data needed for the service.
+- **Access and audit:** Enforce least privilege, strong authentication, access logging, support-access approval and periodic review.
+- **Contractual safeguards:** Require transparency about government requests where legally permitted, challenge requests that are unlawful or overbroad where legally available, minimise disclosure and notify the exporter where permitted. Do not promise that a provider can always notify or successfully challenge a request.
 
-### Step 3: Assess the Risk
-- Because Salesforce is a US company, it is subject to FISA 702. The US government could theoretically compel Salesforce to hand over the unencrypted patient data. This poses a high risk to the fundamental rights of EU patients.
+If the SaaS provider must process health data in plaintext and effective supplementary measures cannot address the identified risks, consider redesigning the service, limiting the data, using a different provider or not proceeding with the transfer.
 
-### Step 4: put in place Supplementary Measures
-To mitigate the risk, we must put in place technical measures that make the data unintelligible to US authorities.
-- **Supplementary Measure 1 (Technical):** BYOK (Bring Your Own Key). HealthPlus holds the encryption keys on-premise in France. Salesforce only sees encrypted blobs.
-- **Supplementary Measure 2 (Organizational):** put in place a "Challenge Policy". If Salesforce receives a government request for data, they must challenge it in court and notify HealthPlus immediately.
+## 5. DPO Advice and Controller Decision
+The DPO advises the controller; the controller remains accountable for the transfer and processing decision. A DPF adequacy route or SCCs do not establish compliance with the rest of the GDPR. Complete the DPIA where required, assess residual risk and consult the supervisory authority under Article 36 before processing if the DPIA indicates high residual risk in the absence of further measures.
 
-### Step 5: DPO Conclusion
-Because we have put in placeed BYOK encryption, even if the US government compels Salesforce to hand over the data, they will only receive encrypted text. The transfer can proceed.
-
+Do not conclude that a transfer can proceed solely because BYOK is enabled or a contract is signed. Document the mechanism, recipient certification or safeguards, technical facts, residual risks, decision owner and review date.
