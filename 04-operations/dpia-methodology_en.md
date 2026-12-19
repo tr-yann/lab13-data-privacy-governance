@@ -26,6 +26,6 @@ Select measures based on the risk: data minimisation, pseudonymisation, encrypti
 Encryption with customer-managed keys can reduce some risks but does not guarantee that the provider never accesses plaintext or that all legal-access risks are eliminated. Assess the actual product architecture and processing paths.
 
 ## 3. DPO Advice and Prior Consultation
-The DPO advises the controller on the DPIA and monitors its performance. If the DPIA indicates that processing would result in a high residual risk in the absence of further measures, the controller must consult the competent supervisory authority before processing under GDPR Article 36. The DPO does not replace the controller as the decision-maker.
+The DPO advises the controller on the DPIA and monitors its performance. If the DPIA indicates that the processing would result in a high risk to individuals in the absence of measures taken by the controller to mitigate that risk, the controller must consult the competent supervisory authority before processing under GDPR Article 36. This is the prior-consultation test; it should not be confused with a conclusion that any high residual risk after mitigation automatically triggers Article 36. The DPO does not replace the controller as the decision-maker.
 
 A DPIA is not complete merely because a supplier contract is signed or a risk score is reduced. Document the decision, residual risks, owners, consultation outcome where required and review triggers.
