@@ -4,7 +4,7 @@
 
 ## Ce qui a bien fonctionné
 - **Classification des Données :** La création des quatre niveaux (de Public à Restreint) a facilité l'explication à l'équipe IT des champs qui nécessitaient un chiffrement et une DLP.
-- **TIA Étape par Étape :** La TIA est complexe, mais la décomposer en un processus en 5 étapes (Cartographie, Juridique, Risque, Mesures Supplémentaires, Conclusion) fournit une méthodologie claire et défendable pour la CNIL.
+- **Évaluation de l'impact du transfert :** La structure en cinq étapes (cartographie, analyse juridique, analyse des risques, mesures supplémentaires et conclusion) constitue une méthode de travail pratique. Il ne s'agit pas d'une méthodologie approuvée par la CNIL ; l'évaluation doit tenir compte du transfert, de la destination, de l'importateur, des données et des orientations juridiques en vigueur.
 
 ## Ce que je ferais différemment
 - **Privacy by Design (PbD) :** J'ajouterais une section sur la façon d'anonymiser ou de pseudonymiser les données des patients avant qu'elles ne soient envoyées à Salesforce. Si les données sont véritablement anonymisées, elles ne sont plus des données personnelles et le RGPD ne s'applique pas. C'est l'atténuation ultime.
