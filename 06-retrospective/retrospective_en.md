@@ -4,7 +4,7 @@
 
 ## What Worked Well
 - **Data Classification:** Creating the four tiers (Public to Restricted) made it easy to explain to the IT team exactly which fields needed encryption and DLP.
-- **TIA Step-by-Step:** The TIA is complex, but breaking it down into a 5-step process (Mapping, Legal, Risk, Supplementary Measures, Conclusion) provides a clear, defensible methodology for the CNIL.
+- **Transfer impact assessment:** The five-step structure (mapping, legal assessment, risk analysis, supplementary measures and conclusion) is a practical working method. It is not a CNIL-approved methodology; the assessment must reflect the transfer, destination, importer, data and current legal guidance.
 
 ## What I Would Do Differently
 - **Privacy by Design (PbD):** I would add a section on how to anonymize or pseudonymize patient data before it goes to Salesforce. If the data is truly anonymized, it is no longer personal data, and GDPR does not apply. This is the ultimate mitigation.
