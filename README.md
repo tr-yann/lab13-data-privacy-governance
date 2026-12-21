@@ -63,3 +63,10 @@ Un fournisseur de soins de santé européen migre les dossiers de ses patients v
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
 - [privacy governance and transfer assurance (EN/FR)](05-governance/privacy-governance-and-transfer-assurance_en_fr.md)
+
+
+## Scenario status / Statut du scénario
+
+The healthcare provider, patient records, CRM migration and transfer scenario are fictional. The templates illustrate an assessment approach and do not establish the lawfulness of any real transfer, processing activity or supplier arrangement.
+
+Le prestataire de santé, les dossiers patients, la migration CRM et le scénario de transfert sont fictifs. Les modèles illustrent une démarche d’évaluation et n’établissent pas la licéité d’un transfert, d’un traitement ou d’un dispositif fournisseur réel.
