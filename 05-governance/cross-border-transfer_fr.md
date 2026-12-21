@@ -3,7 +3,7 @@
 # Playbook de transfert transfrontalier de données
 
 ## 1. Cadre juridique actuel
-L'arrêt Schrems II de la CJUE, rendu en 2020, a invalidé le Privacy Shield UE–États-Unis. La Commission européenne a ensuite adopté, le 10 juillet 2023, la décision d'adéquation relative au cadre UE–États-Unis de protection des données (DPF). Un transfert vers une organisation américaine peut s'appuyer sur l'article 45 du RGPD lorsque le destinataire est actuellement certifié au titre du DPF et que cette certification couvre les données et le traitement concernés. Vérifier le statut du destinataire au moment du transfert ; ne pas supposer que tout fournisseur américain est couvert.
+L'arrêt Schrems II de la CJUE, rendu en 2020, a invalidé le Privacy Shield UE-États-Unis. La Commission européenne a ensuite adopté, le 10 juillet 2023, la décision d'adéquation relative au cadre UE-États-Unis de protection des données (DPF). Un transfert vers une organisation américaine peut s'appuyer sur l'article 45 du RGPD lorsque le destinataire est actuellement certifié au titre du DPF et que cette certification couvre les données et le traitement concernés. Vérifier le statut du destinataire au moment du transfert ; ne pas supposer que tout fournisseur américain est couvert.
 
 Lorsque le destinataire ne relève pas d'une décision d'adéquation applicable, examiner un outil de transfert prévu à l'article 46, tel que les clauses contractuelles types (CCT) de 2021, accompagné d'une analyse d'impact du transfert et de mesures supplémentaires lorsque cela est nécessaire. Un contrat de sous-traitance au titre de l'article 28 demeure nécessaire lorsque le destinataire agit en qualité de sous-traitant, quel que soit le mécanisme de transfert.
 
