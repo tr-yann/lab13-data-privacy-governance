@@ -17,7 +17,7 @@ Patient records include special-category health data under GDPR Article 9. "PHI"
 - **GDPR Article 9:** Conditions for processing special categories of personal data, including health data.
 - **GDPR Article 30:** Records of processing activities.
 - **GDPR Article 35:** DPIA where processing is likely to result in high risk.
-- **GDPR Chapter V (Articles 44–49):** Transfers of personal data to third countries.
+- **GDPR Chapter V (Articles 44-49):** Transfers of personal data to third countries.
 
 ## Success Criteria
 1. **Data Visibility:** Map CRM fields, data subjects, purposes, data sources, recipients and retention periods.
