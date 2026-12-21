@@ -9,7 +9,7 @@
 Les dossiers des patients comprennent des données de santé relevant des catégories particulières de données au sens de l'article 9 du RGPD. Le terme « PHI » est couramment utilisé dans le cadre du droit américain relatif à la santé ; il ne constitue pas une catégorie distincte au titre du RGPD.
 
 1. **Confidentialité et sécurité :** un incident chez le fournisseur ou une mauvaise configuration pourrait exposer des données sensibles de patients.
-2. **Transferts internationaux :** l'accès à des données personnelles de l'UE depuis les États-Unis ou leur stockage aux États-Unis exige un mécanisme de transfert valable au titre du chapitre V du RGPD. Vérifier si l'importateur relève d'une décision d'adéquation actuellement valide, telle que le cadre UE–États-Unis de protection des données ; à défaut, examiner des garanties appropriées telles que les clauses contractuelles types, accompagnées d'une analyse d'impact du transfert lorsque celle-ci est requise.
+2. **Transferts internationaux :** l'accès à des données personnelles de l'UE depuis les États-Unis ou leur stockage aux États-Unis exige un mécanisme de transfert valable au titre du chapitre V du RGPD. Vérifier si l'importateur relève d'une décision d'adéquation actuellement valide, telle que le cadre UE-États-Unis de protection des données ; à défaut, examiner des garanties appropriées telles que les clauses contractuelles types, accompagnées d'une analyse d'impact du transfert lorsque celle-ci est requise.
 3. **Supervision réglementaire :** la CNIL et l'Autorité de protection des données belge peuvent être concernées selon l'établissement du responsable de traitement, les traitements effectués et les règles de compétence de l'autorité chef de file.
 
 ## Contraintes réglementaires et conformité
