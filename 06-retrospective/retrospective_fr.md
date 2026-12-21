@@ -7,7 +7,7 @@
 - **Évaluation de l'impact du transfert :** La structure en cinq étapes (cartographie, analyse juridique, analyse des risques, mesures supplémentaires et conclusion) constitue une méthode de travail pratique. Il ne s'agit pas d'une méthodologie approuvée par la CNIL ; l'évaluation doit tenir compte du transfert, de la destination, de l'importateur, des données et des orientations juridiques en vigueur.
 
 ## Ce que je ferais différemment
-- **Privacy by Design (PbD) :** J'ajouterais une section sur la façon d'anonymiser ou de pseudonymiser les données des patients avant qu'elles ne soient envoyées à Salesforce. Si les données sont véritablement anonymisées, elles ne sont plus des données personnelles et le RGPD ne s'applique pas. C'est l'atténuation ultime.
+- **Privacy by Design (PbD) :** J'ajouterais une section sur la façon d'anonymiser ou de pseudonymiser les données des patients avant qu'elles ne soient envoyées à Salesforce. Lorsque les données sont rendues irréversiblement anonymes, de sorte que les personnes ne sont plus identifiables par des moyens raisonnablement susceptibles d’être utilisés, elles sortent de la définition des données à caractère personnel du RGPD. Cela exige une évaluation documentée du risque de réidentification ; les données pseudonymisées restent des données personnelles. L’anonymisation n’est pas une mesure universelle ni automatiquement adaptée à tous les cas d’usage.
 - **Évaluation du Fournisseur :** J'inclurais une section sur l'évaluation des propres certifications de sécurité de Salesforce (ISO 27701, SOC 2 Type II).
 
 ## Risques Résiduels

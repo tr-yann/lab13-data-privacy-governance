@@ -7,7 +7,7 @@
 - **Transfer impact assessment:** The five-step structure (mapping, legal assessment, risk analysis, supplementary measures and conclusion) is a practical working method. It is not a CNIL-approved methodology; the assessment must reflect the transfer, destination, importer, data and current legal guidance.
 
 ## What I Would Do Differently
-- **Privacy by Design (PbD):** I would add a section on how to anonymize or pseudonymize patient data before it goes to Salesforce. If the data is truly anonymized, it is no longer personal data, and GDPR does not apply. This is the ultimate mitigation.
+- **Privacy by Design (PbD):** I would add a section on how to anonymize or pseudonymize patient data before it goes to Salesforce. Where data is rendered irreversibly anonymous so that individuals are no longer identifiable by means reasonably likely to be used, it falls outside the GDPR definition of personal data. This requires a documented re-identification-risk assessment; pseudonymised data remains personal data. Anonymisation is not a universal or automatically appropriate mitigation for every use case.
 - **Vendor Assessment:** I would include a section on assessing Salesforce's own security certifications (ISO 27701, SOC 2 Type II).
 
 ## Residual Risks
