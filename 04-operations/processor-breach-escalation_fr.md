@@ -1,4 +1,4 @@
-# Processor Breach Notification and Controller Assessment
+# Escalade de crise liée à un incident fournisseur
 
 Un sous-traitant doit notifier au responsable du traitement une violation de données personnelles dans les meilleurs délais après en avoir pris connaissance. Le responsable du traitement doit évaluer de manière indépendante si la violation est susceptible d'engendrer un risque pour les personnes et, lorsque l'article 33 l'exige, notifier l'autorité de contrôle compétente sans retard injustifié et, si possible, dans les 72 heures suivant sa propre prise de connaissance.
 
