@@ -9,10 +9,10 @@ from transfer_assurance import assess_transfer
 
 BASE = {
     "mechanism": "scc",
-    "data_sensitivity": 4,
-    "transfer_volume": 3,
-    "government_access_exposure": 4,
-    "onward_transfer_complexity": 3,
+    "data_sensitivity": 3,
+    "transfer_volume": 2,
+    "government_access_exposure": 2,
+    "onward_transfer_complexity": 2,
     "tia_completed": True,
     "supplementary_measures_effective": True,
     "onward_transfer_assessed": True,
