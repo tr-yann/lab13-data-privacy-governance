@@ -29,7 +29,7 @@ def assess_transfer(case: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(case, dict):
         raise ValueError("case must be an object.")
     mechanism = case.get("mechanism")
-    if mechanism not in MECHANISMS:
+    if not isinstance(mechanism, str) or mechanism not in MECHANISMS:
         raise ValueError(f"mechanism must be one of {', '.join(sorted(MECHANISMS))}.")
 
     factors = {key: _ordinal(case, key) for key in WEIGHTS}
