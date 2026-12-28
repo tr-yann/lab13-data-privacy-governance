@@ -18,7 +18,7 @@ A European healthcare provider is moving patient records to a cloud-based CRM (S
 ## Processor breach notification and controller assessment
 
 - [Processor breach escalation (EN)](04-operations/processor-breach-escalation_en.md)
-- [Notification des violations par les sous-traitants (FR)](04-operations/notification-sous-traitant-violation_fr.md)
+- [Notification des violations par les sous-traitants (FR)](04-operations/processor-breach-escalation_fr.md)
 
 ## Advanced implementation / Implémentation avancée
 
