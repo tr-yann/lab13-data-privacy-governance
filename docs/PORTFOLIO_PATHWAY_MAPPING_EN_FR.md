@@ -1,4 +1,4 @@
-# lab13-data-privacy-governance — Dual-door pathway application / Application aux parcours des deux portes
+# lab13-data-privacy-governance - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** A primary; B supporting.
 
