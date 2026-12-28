@@ -6,7 +6,7 @@ The deterministic model structures evidence for a proposed international persona
 
 The engine applies mechanism-specific evidence gates, common processor-chain and onward-transfer checks, government-access assessment, access-control verification and encryption/key-control evidence. Missing evidence produces a hold; no mechanism produces a blocked status. High ordinal risk scores route to escalation. A complete evidence checklist routes only to DPO/controller/legal review and never to automatic approval.
 
-The risk score uses four 1–5 management assessments: data sensitivity (30%), transfer volume (20%), government-access exposure (30%) and onward-transfer complexity (20%). These are ordinal judgements, not calibrated probabilities. Evidence completeness does not discount risk.
+The risk score uses four 1-5 management assessments: data sensitivity (30%), transfer volume (20%), government-access exposure (30%) and onward-transfer complexity (20%). These are ordinal judgements, not calibrated probabilities. Evidence completeness does not discount risk.
 
 A real assessment must identify exporter/importer roles, destination and onward countries, data categories, purposes, transfer frequency, access locations, subprocessors, retention, technical measures, supplementary measures and the current legal position. Legal review must use current authoritative sources and account for relevant court and regulator decisions. This model is not legal advice, a Transfer Impact Assessment, a DPIA or a compliance certification.
 
