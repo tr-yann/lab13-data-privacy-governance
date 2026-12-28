@@ -1,4 +1,4 @@
-[Lire en Français](cross-border-transfer_fr.md) | English Version
+[Lire en Français](cross-border-transfer.fr.md) | English Version
 
 # Cross-Border Data Transfer Playbook
 

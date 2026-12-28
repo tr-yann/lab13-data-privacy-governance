@@ -1,4 +1,4 @@
-[Lire en Français](data-classification_fr.md) | English Version
+[Lire en Français](data-classification.fr.md) | English Version
 
 # Data Classification Architecture
 

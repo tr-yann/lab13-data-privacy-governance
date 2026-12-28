@@ -1,4 +1,4 @@
-[Read in English](dpia-methodology_en.md) | Version Française
+[Read in English](dpia-methodology.en.md) | Version Française
 
 # Méthodologie d'analyse d'impact relative à la protection des données (AIPD)
 

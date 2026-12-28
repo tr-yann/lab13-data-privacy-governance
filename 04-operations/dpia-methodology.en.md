@@ -1,4 +1,4 @@
-[Lire en Français](dpia-methodology_fr.md) | English Version
+[Lire en Français](dpia-methodology.fr.md) | English Version
 
 # Data Protection Impact Assessment (DPIA) Methodology
 
