@@ -109,7 +109,7 @@ jobs:
           repo = Path.cwd().name
           special = {
             "lab1-nis2-dora-risk-management": {"04-operations/incident-reporting-evidence_en.md":"04-operations/preuves-declaration-incidents_fr.md"},
-            "lab13-data-privacy-governance": {"04-operations/processor-breach-escalation_en.md":"04-operations/notification-sous-traitant-violation_fr.md"},
+            "lab13-data-privacy-governance": {"04-operations/processor-breach-escalation_en.md":"04-operations/processor-breach-escalation_fr.md"},
             "lab18-crisis-management": {"04-operations/third-party-crisis-escalation_en.md":"04-operations/escalade-crise-tiers_fr.md"}
           }.get(repo, {})
           reverse = {v:k for k,v in special.items()}
