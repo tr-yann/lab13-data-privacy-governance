@@ -20,6 +20,11 @@ A European healthcare provider is moving patient records to a cloud-based CRM (S
 - [Processor breach escalation (EN)](04-operations/processor-breach-escalation_en.md)
 - [Notification des violations par les sous-traitants (FR)](04-operations/notification-sous-traitant-violation_fr.md)
 
+## Advanced implementation / Implémentation avancée
+
+- [Cross-border transfer assurance model (EN/FR)](05-governance/transfer-assurance-model_en_fr.md)
+- Deterministic evidence-gate engine and automated tests: `03-implementation/transfer_assurance.py`, `tests/test_transfer_assurance.py`.
+
 ## Repository Structure
 - `01-context/`: The healthcare cloud migration scenario.
 - `02-architecture/`: Data classification and control matrix.
